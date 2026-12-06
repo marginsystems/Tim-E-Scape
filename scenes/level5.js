@@ -828,4 +828,3 @@ class Level5 extends Phaser.Scene {
   }
 }
 
-this.game.scene.add('Level5', Level5, true)
